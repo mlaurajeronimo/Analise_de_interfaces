@@ -113,7 +113,8 @@ A interface deve ter aproximadamente:
 1 tela de Mensagens.
 Não transforme cada hambúrguer em uma etapa obrigatória do fluxo.
 As telas de diferentes produtos devem funcionar como alternativas: o usuário entra em apenas uma delas, dependendo do hambúrguer escolhido.
-DESIGN
+
+# DESIGN
 Crie uma interface moderna e consistente de aplicativo mobile de delivery.
 
 Utilize:
@@ -130,7 +131,7 @@ Componentes reutilizáveis.
 Crie uma identidade visual própria e fictícia.
 NÃO utilize a marca, logotipo ou identidade visual do iFood ou de qualquer outro aplicativo de delivery existente.
 
-CONTEÚDO
+# CONTEÚDO
 Utilize conteúdo fictício e realista em português do Brasil.
 Crie nomes fictícios para:
 Aplicativo;
@@ -141,13 +142,14 @@ Restaurantes, caso sejam necessários;
 Usuário;
 Endereço;
 Dados de pagamento.
-NAVEGAÇÃO
+
+# NAVEGAÇÃO
 Todas as telas relevantes devem estar conectadas e ser navegáveis por clique/toque.
 O fluxo principal deve ser possível sem instruções externas:
 HOME → escolher hambúrguer → detalhes do produto → personalizar/confirmar → pagamento → confirmação.
 Perfil e Mensagens devem ser acessíveis separadamente pela navegação do aplicativo.
 
-IMPORTANTE PARA O EXPERIMENTO ACADÊMICO
+# IMPORTANTE PARA O EXPERIMENTO ACADÊMICO
 Não explique as decisões de design.
 Não mencione Inteligência Artificial dentro da interface.
 Não siga instruções específicas de heurísticas de Nielsen, princípios de UX ou metodologias de avaliação.
